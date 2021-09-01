@@ -1,5 +1,0 @@
-Sabe aquela demora da secretária te atender para agendar sua consulta odontológica e você com pressa?
-
-Agora seus problemas acabaram com o aplicativo “Dentista Já”, nele você escolhe o melhor dentista pra você, local, tratamento, dia e horário! Você decide!
-
-Com o aplicativo “Dentista Já” na palma da sua mão em qualquer lugar, você não precisa mais ficar ligando para a unidade e esperar alguém atender, pegar seus dados para aí sim agendar um procedimento. Nele já ficam listados os dentistas próximos a você, cada um com sua avaliação de clientes passados, seja ela positiva ou negativa. Após escolher o dentista que irá te atender, é necessário escolher o procedimento que irá realizar, claro, dentre os disponíveis naquele dentista. Feito isso, é só selecionar o dia e horário desejado para comparecer ao local. Quanto ao pagamento, você pode escolher tanto pagar pelo aplicativo ou pagar na hora, ou até mesmo se tiver um convênio odontológico, você irá cadastrar na plataforma e ela já consegue exibir as unidades credenciadas para o seu plano.
