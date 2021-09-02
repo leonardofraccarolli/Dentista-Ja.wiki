@@ -1,1 +1,1 @@
-![Diagrama de Caso de Usos](https://ibb.co/rv5FjG4)
+![Diagrama de Caso de Usos](https://prnt.sc/1qzsv8c)
