@@ -1,0 +1,1 @@
+Link do diagrama: ![](https://ibb.co/rv5FjG4)
